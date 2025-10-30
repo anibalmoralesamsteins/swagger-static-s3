@@ -1,0 +1,9 @@
+aws_region             = "us-east-1"
+bucket_name           = "my-swagger-ui-bucket-unique-name"
+cloudfront_price_class = "PriceClass_100"
+
+tags = {
+  Environment = "production"
+  Project     = "actualizar-producto-api"
+  Owner       = "your-team"
+}
